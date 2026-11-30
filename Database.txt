@@ -1,3 +1,7 @@
 record1 
 record2
+<<<<<<< HEAD
 record3
+=======
+record 3
+>>>>>>> 509494886401c84054973a2fcee7750538f3866a
